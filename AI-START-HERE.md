@@ -9,6 +9,9 @@
 4. Distinguish **implemented**, **user-tested**, **experimental**, **unverified**, and **proposed**. Never equate a documented design or historical branch with a deployed feature.
 5. Do not assume that reading a GitHub URL automatically loads its content into another chat. In another project, explicitly fetch this entry point and the relevant linked references.
 
+## Graphics research and production direction
+For graphics method selection, research experiments, or proposed new graphics functions, read [Graphics Research Roadmap](AI-GRAPHICS-RESEARCH-ROADMAP.md) and its linked Idle World production guide and earlier native graphics research. Sprite Factory is the retained workshop; research approval is not production implementation approval.
+
 ## Capability verification and enhancement rule
 - **Supported:** Use the documented workflow and confirm its constraints.
 - **Not supported but potentially useful:** Clearly identify the missing capability and propose a reusable Sprite Factory enhancement. Explain the friction removed, beneficiaries across projects, smallest useful increment, risks, and verification needed.
