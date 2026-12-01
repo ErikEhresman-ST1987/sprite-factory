@@ -12,6 +12,8 @@
 ## Graphics research and production direction
 For graphics method selection, research experiments, or proposed new graphics functions, read [Graphics Research Roadmap](AI-GRAPHICS-RESEARCH-ROADMAP.md) and its linked Idle World production guide and earlier native graphics research. Sprite Factory is the retained workshop; research approval is not production implementation approval.
 
+Accepted spacecraft feasibility protocol: [Modular native SVG construction](AI-MODULAR-SVG-CONSTRUCTION.md). Apply directly in target game; other object families require verification.
+
 ## Capability verification and enhancement rule
 - **Supported:** Use the documented workflow and confirm its constraints.
 - **Not supported but potentially useful:** Clearly identify the missing capability and propose a reusable Sprite Factory enhancement. Explain the friction removed, beneficiaries across projects, smallest useful increment, risks, and verification needed.
