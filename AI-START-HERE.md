@@ -41,3 +41,5 @@ Accepted spacecraft feasibility protocol: [Modular native SVG construction](AI-M
 
 ## Safety of changes
 Use the current `main` implementation, inspect the affected files and regression guidance, propose a bounded increment, and verify before claiming acceptance. Do not merge historical branches wholesale or overwrite working code from older documentation.
+
+For narrative-driven scene interaction and contact presentation, also consult the [Module Library Ink adventure integration guide](https://github.com/ErikEhresman-ST1987/module-library/blob/main/lessons/ink-adventure-package-integration.md). Graphics remain presentation; narrative and gameplay effects are owned by the target game.
