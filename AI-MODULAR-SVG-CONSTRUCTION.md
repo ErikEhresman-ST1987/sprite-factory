@@ -1,7 +1,7 @@
 # Modular native SVG construction — AI protocol v1.0
 Status: user-accepted spacecraft feasibility, not universal production verification. 2026-11-30.
 ## Selection
-Use for related vehicles and other objects with reusable geometry. AI constructs directly in target code; human approves appearance. No editor, raster export or library required. Buildings and characters need their own verification.
+Use for related vehicles and other objects with reusable geometry. AI constructs directly in target code; human approves appearance. No editor, raster export or library required. Buildings still require verification. Characters have a separate accepted feasibility protocol: [Modular native character construction](AI-MODULAR-CHARACTER-CONSTRUCTION.md).
 ## Construction
 1. Establish common projection, viewBox, attachment zones, layering, material gradients and light direction. Author one coherent baseline, then separate functional geometry into named component registries. For spacecraft use engine behind hull, cockpit, utility, accents; verify occlusion and exhaust anchors per design.
 2. Save explicit stable component IDs and palette ID, not random seed alone or generated markup. Validate IDs against registries; preserve old definitions when adding parts. Use versioned migrations for intentional incompatible changes. Restrict combinations only for demonstrated visual or gameplay reasons.
