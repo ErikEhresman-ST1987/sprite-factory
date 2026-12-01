@@ -2,7 +2,7 @@
 
 Date: 2026-11-29
 Audience: AI development agents
-Status: User-approved research direction; native modular feasibility accepted for spacecraft, characters, structures and interactive scenes; integrated verification pending. No production implementation authorization.
+Status: User-approved research direction; native modular feasibility accepted for spacecraft, characters, structures and interactive scenes; integrated feasibility accepted (F03f 56/56 iPad Safari). No production implementation authorization.
 Canonical home: Sprite Factory, main. This living roadmap supersedes the earlier proposed research sequence, not existing production contracts.
 
 ## Goal Box
@@ -67,6 +67,6 @@ Subjects: several related buildings and civilian spacecraft. Compare individuall
 |---|---|---|
 | NG-A | Direction approved; execution pending | Propose first controlled water processor comparison |
 | NG-B | Direction approved; execution pending | Define first sprite comparison after NG-A or when user reprioritizes |
-| NG-C | Spacecraft, characters, structures and interactive scenes accepted in isolated Farpoint Rift tests | [Spacecraft](AI-MODULAR-SVG-CONSTRUCTION.md), [characters](AI-MODULAR-CHARACTER-CONSTRUCTION.md), [Native modular structures and interactive scenes](AI-NATIVE-SCENE-INTEGRATION.md); integrated verification pending |
+| NG-C | Spacecraft, characters, structures and interactive scenes accepted in isolated Farpoint Rift tests | [Spacecraft](AI-MODULAR-SVG-CONSTRUCTION.md), [characters](AI-MODULAR-CHARACTER-CONSTRUCTION.md), [Native modular structures and interactive scenes](AI-NATIVE-SCENE-INTEGRATION.md); integrated feasibility accepted; target-game verification required |
 
 Maintain a short results record per experiment with baseline, variants, evidence, limitations, user decision and next action. Update this roadmap only when direction or status changes. Original roadmap creation did not execute experiments; subsequent spacecraft evidence is linked above.
