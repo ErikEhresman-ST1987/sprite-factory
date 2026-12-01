@@ -2,6 +2,9 @@
 
 **Audience:** Development chats for Little Field Farm, Farpoint Rift, or other games. Begin with [AI-START-HERE.md](AI-START-HERE.md) and read the relevant tool reference. This is an integration contract, not a claim that any specific game already supports the outputs.
 
+## Native graphics alternative
+For suitable directly authored SVG/CSS/JS graphics, use the accepted modular spacecraft, character and [Native modular structures and interactive scenes](AI-NATIVE-SCENE-INTEGRATION.md) protocols linked from AI-START-HERE.md. No export or Workshop processing required. The following pipeline applies to raster/Workshop assets.
+
 ## Choose the minimal asset pipeline
 | Game need | Preparation | Files to retain / deliver |
 | --- | --- | --- |
