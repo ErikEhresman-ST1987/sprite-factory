@@ -2,7 +2,7 @@
 
 Date: 2026-11-29
 Audience: AI development agents
-Status: User-approved research direction; experiments not yet executed; no implementation authorization.
+Status: User-approved research direction; native modular feasibility accepted for spacecraft, characters, structures and interactive scenes; integrated verification pending. No production implementation authorization.
 Canonical home: Sprite Factory, main. This living roadmap supersedes the earlier proposed research sequence, not existing production contracts.
 
 ## Goal Box
@@ -25,7 +25,7 @@ Each protocol should specify method selection, inputs, construction steps, refer
 | Native SVG + CSS + JS | Buildings, machinery, equipment, vehicles, local motion | User-accepted in Idle World |
 | Reference-driven advanced SVG | More complex silhouettes, material detail, important objects | Proposed comparison |
 | Programmatic pixel art (Canvas or compact SVG) | Retro characters, animals, small sprites, animation | New research candidate |
-| Modular 2D construction | Related buildings, vehicles, reusable parts | Research candidate |
+| Modular 2D construction | Related buildings, vehicles, reusable parts | User-accepted isolated Farpoint Rift feasibility |
 | AI-generated raster + existing Sprite Factory | Detailed backgrounds, portraits, interiors, story art, complex sprites | Established workflow |
 | Hybrid layered scenes | Raster scenery plus native objects, sprites, hotspots and UI | Existing components; evaluate integration as needed |
 
@@ -67,6 +67,6 @@ Subjects: several related buildings and civilian spacecraft. Compare individuall
 |---|---|---|
 | NG-A | Direction approved; execution pending | Propose first controlled water processor comparison |
 | NG-B | Direction approved; execution pending | Define first sprite comparison after NG-A or when user reprioritizes |
-| NG-C | Spacecraft feasibility accepted in Farpoint Rift | [Reusable protocol](AI-MODULAR-SVG-CONSTRUCTION.md); characters and structures pending |
+| NG-C | Spacecraft, characters, structures and interactive scenes accepted in isolated Farpoint Rift tests | [Spacecraft](AI-MODULAR-SVG-CONSTRUCTION.md), [characters](AI-MODULAR-CHARACTER-CONSTRUCTION.md), [Native modular structures and interactive scenes](AI-NATIVE-SCENE-INTEGRATION.md); integrated verification pending |
 
 Maintain a short results record per experiment with baseline, variants, evidence, limitations, user decision and next action. Update this roadmap only when direction or status changes. Original roadmap creation did not execute experiments; subsequent spacecraft evidence is linked above.
